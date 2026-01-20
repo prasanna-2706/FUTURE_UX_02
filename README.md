@@ -25,5 +25,5 @@ This project focuses on designing a mobile-first appointment booking experience 
 - Touch-friendly buttons and layouts
 - Confirmation screen for user reassurance
 
-## Figma Design Link
-[View Figma Design](PASTE_YOUR_FIGMA_LINK_HERE)
+ Figma Design Link
+[View Figma Design](https://www.figma.com/design/s3ZWfEjD3YjRhgJ78oej0X/Appointment-Booking-App?node-id=0-1&t=sFPJDDQQ8CWu7Odt-1)
